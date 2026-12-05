@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-sudo apt-get update && sudo apt-get install -y sl
+sudo apt-get update && sudo apt-get install sl -y
